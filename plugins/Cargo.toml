@@ -99,6 +99,7 @@ members  = [
   "view-icons",
   "view-raw",
   "voice-indicator",
+  "voice-log",
   "voice-message-button",
   "who-reacted",
 ]
